@@ -4,13 +4,13 @@ export interface Ticker {
 }
 
 export interface TickerGroup {
-  title: string;
+  title?: string;
   tickers: Ticker[];
 }
 
 export const TICKER_GROUPS: TickerGroup[] = [
   {
-    title: 'Magnificent Seven',
+    title: 'Big Tech',
     tickers: [
       { proName: 'NASDAQ:NVDA', title: 'Nvidia' },
       { proName: 'NASDAQ:GOOGL', title: 'Google' },
@@ -19,6 +19,17 @@ export const TICKER_GROUPS: TickerGroup[] = [
       { proName: 'NASDAQ:MSFT', title: 'Microsoft' },
       { proName: 'NASDAQ:META', title: 'Meta' },
       { proName: 'NASDAQ:TSLA', title: 'Tesla' },
+    ],
+  },
+  {
+    title: 'Tech',
+    tickers: [
+      { proName: 'NASDAQ:INTC', title: 'Intel' },
+      { proName: 'NASDAQ:MU', title: 'Micron' },
+      { proName: 'NASDAQ:AMD', title: 'AMD' },
+      { proName: 'NYSE:ORCL', title: 'Oracle' },
+      { proName: 'NASDAQ:SPCX', title: 'SpaceX' },
+      { proName: 'NYSE:RDDT', title: 'Reddit' },
     ],
   },
   {

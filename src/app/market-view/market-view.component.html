@@ -1,7 +1,9 @@
 <div class="market">
-  @for (group of groups; track group.title) {
+  @for (group of groups; track $index) {
     <section class="group">
-      <h2>{{ group.title }}</h2>
+      @if (group.title) {
+        <h2>{{ group.title }}</h2>
+      }
       @for (row of group.rows; track $index) {
         <app-ticker-multi [tickers]="row" />
       }
